@@ -12,4 +12,4 @@ binding = "ASSETS"
 [[d1_databases]]
 binding = "DB"
 database_name = "prayhodl-db"
-database_id = "여기에_D1_ID_입력"
+database_id = "75f644d2-1e20-47e5-ba84-198a541d86be"
